@@ -6,16 +6,16 @@ class hero{
     }
     write(){
         if(this.heroType == "mago"){
-            console.log(`O tipo ${this.heroType} atacou usando magia`)
+            console.log(`O ${this.heroType} atacou usando magia`)
         }else if(this.heroType == "guerreiro"){
-            console.log(`O tipo ${this.heroType} atacou usando espada`)
+            console.log(`O ${this.heroType} atacou usando espada`)
         }else if(this.heroType == "monge"){
-            console.log(`O tipo ${this.heroType} atacou usando artes marciais`)
+            console.log(`O ${this.heroType} atacou usando artes marciais`)
         }else if(this.heroType == "ninja"){
-            console.log(`O tipo ${this.heroType} atacou usando shuriken`)
+            console.log(`O ${this.heroType} atacou usando shuriken`)
         }
         
     }
 }
-let message = new hero("Frodo","20", "guerreiro")
+let message = new hero("Frodo","20", "ninja")
 message.write()
